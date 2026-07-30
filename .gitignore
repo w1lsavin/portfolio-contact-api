@@ -1,0 +1,17 @@
+__pycache__/ 
+*.pyc 
+.venv/ 
+venv/ 
+.env 
+logs/*.log 
+data/contacts.json 
+data/metrics.json 
+data/emails/*.txt 
+.pytest_cache/ 
+*.egg-info/ 
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
